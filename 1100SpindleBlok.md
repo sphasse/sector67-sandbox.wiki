@@ -82,7 +82,7 @@ Reference-style:
 
 [logo]: https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "Logo Title Text 2"
 
-[spindle-fault classicladder program]: http://github.com/sphasse/sector67-sandbox/raw/master/ProjectSheetCake/docs/images/spindle-fault-ladder-program.png
+![spindle-fault classicladder program](https://github.com/sphasse/sector67-sandbox/raw/master/ProjectSheetCake/docs/images/spindle-fault-ladder-program.png "Spindle-fault classicladder program")
 
 The signals to integrate with this program were integrated via separate a hal file:
 
