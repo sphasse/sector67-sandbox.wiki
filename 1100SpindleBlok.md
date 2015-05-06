@@ -76,8 +76,6 @@ Implementing this solution tool a little more work than expected, since the simp
 
 ![spindle-fault classicladder program](http://raw.githubusercontent.com/sphasse/sector67-sandbox/master/ProjectSheetCake/docs/images/spindle-fault-ladder-program.png)
 
-![http://raw.githubusercontent.com/sphasse/sector67-sandbox/master/ProjectSheetCake/docs/images/spindle-fault-ladder-program.png](http://raw.githubusercontent.com/sphasse/sector67-sandbox/master/ProjectSheetCake/docs/images/spindle-fault-ladder-program.png)
-
 The signals to integrate with this program were integrated via separate a hal file:
 
 spindle-fault.hal:
